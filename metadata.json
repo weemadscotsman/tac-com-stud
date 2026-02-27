@@ -1,0 +1,7 @@
+{
+  "name": "CANN.ON.AI",
+  "description": "CANN.ON.AI // NOCORDS - Tactical communication matrix with autonomous agent integration and sovereign identity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
